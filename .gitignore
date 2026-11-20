@@ -1,0 +1,13 @@
+# Arquivos Python
+__pycache__/
+*.pyc
+
+# Ambiente virtual
+venv/
+.venv/
+
+# Configurações locais e credenciais
+config.py
+
+# Arquivos da IDE
+.idea/
